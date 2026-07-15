@@ -1,0 +1,10 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: alpha-web-admin:latest
+    container_name: alpha-web-admin
+    ports:
+      - "3000:80"
+    restart: unless-stopped
